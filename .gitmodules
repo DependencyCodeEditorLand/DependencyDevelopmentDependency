@@ -1,4 +1,5 @@
 [submodule "HindSight"]
 	path = HindSight
 	url = ssh://git@github.com/DependencyCodeEditorLand/HindSight.git
+	ignore = all
 	branch = main

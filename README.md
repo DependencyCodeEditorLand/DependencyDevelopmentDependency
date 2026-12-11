@@ -15,6 +15,50 @@
 			</h3>
 		</td>
 	</tr>
+	<tr>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/HindSight" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/HindSight?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/HindSight?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/HindSight?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/HindSight" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/HindSight?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/HindSight?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/HindSight?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/HindSight" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/HindSight?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/HindSight?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/HindSight?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/HindSight" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/HindSight/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/HindSight/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/HindSight/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/HindSight" target="_blank">
+				<b>
+					HindSight&#x2001;📦
+				</b>
+			</a>
+		</td>
+		<td valign="top" colspan="2"></td>
+	</tr>
 </table>
 
 ## Funding & Acknowledgements&#x2001;🙏🏻
