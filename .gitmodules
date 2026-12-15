@@ -48,6 +48,8 @@
 	path = bbtree
 	url = ssh://git@github.com/DependencyCodeEditorLand/bbtree.git
 	ignore = all
+
 [submodule "porffor"]
 	path = porffor
 	url = ssh://git@github.com/DependencyCodeEditorLand/porffor.git
+	ignore = all
