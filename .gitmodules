@@ -43,3 +43,6 @@
 	path = topcoat
 	url = https://github.com/tokio-rs/topcoat.git
 	ignore = all
+[submodule "bbtree"]
+	path = bbtree
+	url = ssh://git@github.com/DependencyCodeEditorLand/bbtree.git
