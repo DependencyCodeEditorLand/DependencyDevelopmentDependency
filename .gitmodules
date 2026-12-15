@@ -3,3 +3,39 @@
 	url = ssh://git@github.com/DependencyCodeEditorLand/HindSight.git
 	ignore = all
 	branch = Integration
+
+[submodule "redb"]
+	path = redb
+	url = ssh://git@github.com/DependencyCodeEditorLand/redb.git
+	ignore = all
+
+[submodule "salsa"]
+	path = salsa
+	url = ssh://git@github.com/DependencyCodeEditorLand/salsa.git
+	ignore = all
+
+[submodule "Ascent"]
+	path = Ascent
+	url = ssh://git@github.com/DependencyCodeEditorLand/Ascent.git
+	ignore = all
+
+[submodule "differential-dataflow"]
+	path = differential-dataflow
+	url = ssh://git@github.com/DependencyCodeEditorLand/differential-dataflow.git
+	ignore = all
+
+[submodule "timely-dataflow"]
+	path = timely-dataflow
+	url = ssh://git@github.com/DependencyCodeEditorLand/timely-dataflow.git
+	ignore = all
+
+[submodule "egglog"]
+	path = egglog
+	url = ssh://git@github.com/DependencyCodeEditorLand/egglog.git
+	ignore = all
+
+[submodule "WorkTable"]
+	path = WorkTable
+	url = ssh://git@github.com/DependencyCodeEditorLand/WorkTable.git
+	ignore = all
+
