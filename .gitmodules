@@ -53,9 +53,13 @@
 	path = porffor
 	url = ssh://git@github.com/DependencyCodeEditorLand/porffor.git
 	ignore = all
+
 [submodule "rust-analyzer"]
 	path = rust-analyzer
 	url = ssh://git@github.com/DependencyCodeEditorLand/rust-analyzer.git
+	ignore = all
+
 [submodule "rowan"]
 	path = rowan
 	url = ssh://git@github.com/DependencyCodeEditorLand/rowan.git
+	ignore = all
