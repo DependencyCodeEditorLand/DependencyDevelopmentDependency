@@ -57,3 +57,6 @@
 	path = rowan
 	url = ssh://git@github.com/DependencyCodeEditorLand/rowan.git
 	ignore = all
+[submodule "napi-rs"]
+	path = napi-rs
+	url = ssh://git@github.com/DependencyCodeEditorLand/napi-rs.git
