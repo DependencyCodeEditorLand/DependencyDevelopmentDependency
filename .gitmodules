@@ -62,6 +62,8 @@
 	path = napi-rs
 	url = ssh://git@github.com/DependencyCodeEditorLand/napi-rs.git
 	ignore = all
+
 [submodule "tsrs"]
 	path = tsrs
 	url = ssh://git@github.com/DependencyCodeEditorLand/tsrs.git
+	ignore = all
